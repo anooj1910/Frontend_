@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College ERP - Fee Management</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      height: 100vh;
+      overflow: hidden;
+      background: linear-gradient(to right, #e0f7fa, #f1f8e9);
+    }
+    .sidebar {
+      width: 220px;
+      background: linear-gradient(180deg, #1a237e, #283593);
+      color: white;
+      padding: 20px;
+      height: 100%;
+      position: fixed;
+      box-shadow: 2px 0 8px rgba(0,0,0,0.2);
+    }
+    .sidebar h2 {
+      margin: 0 0 25px;
+      font-size: 1.3em;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+    .sidebar li {
+      margin: 12px 0;
+    }
+    .sidebar a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      padding: 12px;
+      border-radius: 8px;
+      transition: background 0.3s, transform 0.2s;
+    }
+    .sidebar a:hover,
+    .sidebar a.active {
+      background-color: #3949ab;
+      transform: translateX(5px);
+    }
+    .main-content {
+      margin-left: 220px;
+      padding: 40px;
+      width: calc(100% - 220px);
+      overflow-y: auto;
+      text-align: center;
+      background: url("https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1500&q=80") no-repeat center/cover;
+      position: relative;
+      color: white;
+    }
+    .main-content::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+    }
+    .main-content h1,
+    .main-content p {
+      position: relative;
+      z-index: 1;
+    }
+    .main-content h1 {
+      font-size: 2.5em;
+      margin-bottom: 15px;
+    }
+    .main-content p {
+      font-size: 1.2em;
+    }
+  </style>
+</head>
+<body>
+  <nav class="sidebar">
+    <h2>COLLEGE ERP</h2>
+    <ul>
+      <li><a href="Dashboard.html">Dashboard</a></li>
+      <li><a href="Admissions.html">Admissions</a></li>
+      <li><a href="FeeManagement.html" class="active">Fee Management</a></li>
+      <li><a href="HostelOperations.html">Hostel Operations</a></li>
+      <li><a href="Examinations.html">Examinations</a></li>
+      <li><a href="Reports.html">Reports</a></li>
+      <li><a href="Communication.html">Communication</a></li>
+    </ul>
+  </nav>
+  <div class="main-content">
+    <h1>Fee Management</h1>
+    <p>Handle fee collection and pending payments here.</p>
+  </div>
+</body>
+</html>
